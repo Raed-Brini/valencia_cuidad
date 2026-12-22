@@ -1123,6 +1123,12 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-size: 0.75rem;
   color: #bbb;
 }
+.footer-credits {
+  flex-basis: 100%;
+  font-size: 0.8rem;
+  color: #666;
+}
+.footer-credits a { text-decoration: underline; }
 
 /* ============================================================
    RESPONSIVE

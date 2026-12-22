@@ -10,4 +10,4 @@ Written in plain HTML, CSS and JavaScript, with no framework. To run it, open `i
 
 See also [Las Fallas](https://github.com/Raed-Brini/las_fallas), about the city's festival of fire.
 
-Made by [Raed Brini](https://github.com/Raed-Brini).
+Made by [Raed Brini](https://github.com/Raed-Brini) and Ameur Grolli.
